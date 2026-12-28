@@ -7,7 +7,10 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#eff8ff;color:#232047;font:1.06rem/1.65 system-ui,sans-serif}
-main,nav{max-width:48rem;margin:auto}
+main,nav,header{max-width:48rem;margin:auto}
+header{background:#120e2f}
+header img{display:block;width: min(100%,252px);height:244px;object-fit:cover;margin:auto}
+@media(max-width:252px){header img{height:96vw}}
 nav{display:flex;justify-content:center;gap:1.4rem;background:#302466;padding:.85rem;position:sticky;top:0}
 nav a{color:white;font-weight:650;text-underline-offset:.25rem}
 article{padding:clamp(1rem,5vw,3rem);background:white;scroll-margin-top:4rem;border-bottom:5px solid #9de8f7}
@@ -20,6 +23,7 @@ small{color:#544f70}
 </style>
 </head>
 <body>
+<header><img src="arrolumi.png" width="405" height="720" alt="Arrolumi: Puzzle Adventure"></header>
 <nav aria-label="Мова / Language"><a href="#uk" lang="uk">Українська</a><a href="#en" lang="en">English</a></nav>
 <main>
 <article id="uk" lang="uk">
